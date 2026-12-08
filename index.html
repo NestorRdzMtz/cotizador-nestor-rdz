@@ -2319,6 +2319,21 @@
 
   <!-- LÓGICA DE NEGOCIO Y CÁLCULO FINANCIERO -->
   <script>
+const URL_SHEETS = "https://script.google.com/macros/s/TU_ID_DE_IMPLEMENTACION/exec";
+
+async function sincronizarHaciaSheets(payload) {
+  if (!URL_SHEETS || URL_SHEETS.includes("TU_ID_DE_IMPLEMENTACION")) return;
+  try {
+    await fetch(URL_SHEETS, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload)
+    });
+  } catch (err) {
+    console.warn("No se pudo sincronizar con Google Sheets:", err);
+  }
+}
+
     // Estado Global de la Aplicación
     const state = {
       currency: 'MXN',
@@ -2607,6 +2622,12 @@
           state.clientsDirectory = clientsList;
           persistClientsDirectory();
           saveRawMaterialsStorage(rawMaterialsList);
+
+          sincronizarHaciaSheets({
+    quotes: quotesList,
+    clients: clientsList,
+    rawMaterials: rawMaterialsList
+  });
 
           loadHistoryFromStorage();
           renderSavedQuotesDashboard();
