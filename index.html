@@ -2319,54 +2319,6 @@
 
   <!-- LÓGICA DE NEGOCIO Y CÁLCULO FINANCIERO -->
   <script>
-const URL_SHEETS = "https://script.google.com/macros/s/TU_ID_DE_IMPLEMENTACION/exec";
-
-async function sincronizarHaciaSheets(payload) {
-  if (!URL_SHEETS || URL_SHEETS.includes("TU_ID_DE_IMPLEMENTACION")) return;
-  try {
-    await fetch(URL_SHEETS, {
-      method: "POST",
-      headers: { "Content-Type": "text/plain;charset=utf-8" },
-      body: JSON.stringify(payload)
-    });
-  } catch (err) {
-    console.warn("No se pudo sincronizar con Google Sheets:", err);
-  }
-}
-
-async function cargarDesdeSheetsAlIniciar() {
-  if (!URL_SHEETS || URL_SHEETS.includes("https://script.google.com/macros/s/AKfycbyiXUQjPUbocZPqBko4I9cdC5I4pB4CNOOUTj_q67-IyB9Yhe01rS_zXCokXftaWK_s/exec")) return;
-  try {
-    const respuesta = await fetch(URL_SHEETS);
-    const datos = await respuesta.json();
-    if (!datos || typeof datos !== "object") return;
-
-    if (Array.isArray(datos.quotes)) {
-      localStorage.setItem(STORAGE_KEY_HISTORY, JSON.stringify(datos.quotes));
-    }
-    if (Array.isArray(datos.clients)) {
-      state.clientsDirectory = datos.clients;
-      persistClientsDirectory();
-    }
-    if (Array.isArray(datos.rawMaterials)) {
-      saveRawMaterialsStorage(datos.rawMaterials);
-    }
-
-    loadHistoryFromStorage();
-    renderSavedQuotesDashboard();
-    renderWorkloadTab();
-    renderMonthlySummaryTab();
-    renderRawMaterialsTab();
-    recalculateAll();
-  } catch (err) {
-    console.warn("No se pudo cargar desde Google Sheets:", err);
-  }
-}
-
-window.addEventListener("DOMContentLoaded", () => {
-  cargarDesdeSheetsAlIniciar();
-});
-
     // Estado Global de la Aplicación
     const state = {
       currency: 'MXN',
@@ -2655,12 +2607,6 @@ window.addEventListener("DOMContentLoaded", () => {
           state.clientsDirectory = clientsList;
           persistClientsDirectory();
           saveRawMaterialsStorage(rawMaterialsList);
-
-          sincronizarHaciaSheets({
-    quotes: quotesList,
-    clients: clientsList,
-    rawMaterials: rawMaterialsList
-  });
 
           loadHistoryFromStorage();
           renderSavedQuotesDashboard();
