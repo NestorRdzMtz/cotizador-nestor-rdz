@@ -1,0 +1,652 @@
+{
+  "app": "Cotizador Industrial de Maquinados | AYM / LEGZZ",
+  "version": "1.2",
+  "exportedAt": "2026-12-08T16:03:39.871Z",
+  "data": {
+    "quotes": [
+      {
+        "id": 1796677404790,
+        "folio": "COT-2027-003",
+        "company": "AYM",
+        "clientName": "MAGNA ELECTRONICS SYSTEMS DE MEXICO S.A. DE C.V.",
+        "clientContact": "Jonathan Maldonado",
+        "projectRef": "MESA RETIRO DE PALLETS",
+        "quoteDate": "2026-12-07",
+        "deliveryTime": "10 -12 días hábiles",
+        "currency": "MXN",
+        "exchangeRate": "18.50",
+        "items": [
+          {
+            "description": "FABRICACION DE MESA DE RETIRO DE PALLETS, EN PERFIL 40MM,",
+            "process": "Fresadora Convencional",
+            "mainProcess": "Fresadora Convencional",
+            "mainOpHours": 10,
+            "extraProcesses": [],
+            "materials": [
+              {
+                "rawMatId": 1796330078402,
+                "category": "perfil",
+                "spec": "PERFIL 40MM R8",
+                "cutWidthIn": 0,
+                "cutLengthIn": 562,
+                "cutQty": 1,
+                "note": "Perfil Sec. 40mm\" × Largo 236\" • Corte 562.00\"",
+                "cost": 4091.68
+              },
+              {
+                "rawMatId": 1796400726311,
+                "category": "angulo",
+                "spec": "ANGULO ALUMINIO",
+                "cutWidthIn": 0,
+                "cutLengthIn": 360,
+                "cutQty": 1,
+                "note": "Ángulo 1/16\" × 1.5\" × Largo 236\" • Corte 360.00\"",
+                "cost": 382.21
+              },
+              {
+                "rawMatId": 1796413800908,
+                "category": "suministro",
+                "spec": "COVER SLOT GRIS",
+                "cutWidthIn": 0,
+                "cutLengthIn": 0,
+                "cutQty": 28,
+                "note": "Suministro (28 pzas)",
+                "cost": 1039.36
+              },
+              {
+                "rawMatId": 1796400897629,
+                "category": "suministro",
+                "spec": "RUEDA ESD",
+                "cutWidthIn": 0,
+                "cutLengthIn": 0,
+                "cutQty": 4,
+                "note": "Suministro (4 pzas)",
+                "cost": 3111.44
+              },
+              {
+                "rawMatId": 1796676978071,
+                "category": "placa",
+                "spec": "TAPETE ESD AZUL",
+                "cutWidthIn": 26,
+                "cutLengthIn": 31,
+                "cutQty": 1,
+                "note": "Placa Esp. .0788 × 26\" × 31\" (806.00 in²)",
+                "cost": 3204.03
+              },
+              {
+                "rawMatId": 1796677241932,
+                "category": "placa",
+                "spec": "MELAMINA MDF",
+                "cutWidthIn": 26,
+                "cutLengthIn": 31,
+                "cutQty": 1,
+                "note": "Placa Esp. 0.590 × 26\" × 31\" (806.00 in²)",
+                "cost": 142.03
+              }
+            ],
+            "materialSummary": "PERFIL 40MM R8 (Perfil Sec. 40mm\" × Largo 236\" • Corte 562.00\") + ANGULO ALUMINIO (Ángulo 1/16\" × 1.5\" × Largo 236\" • Corte 360.00\") + COVER SLOT GRIS (Suministro (28 pzas)) + RUEDA ESD (Suministro (4 pzas)) + TAPETE ESD AZUL (Placa Esp. .0788 × 26\" × 31\" (806.00 in²)) + MELAMINA MDF (Placa Esp. 0.590 × 26\" × 31\" (806.00 in²))",
+            "qty": 1,
+            "opHours": 10,
+            "opRate": 650,
+            "profitMode": "percent",
+            "profitInput": 85,
+            "extraCommMode": "percent",
+            "extraCommInput": 12,
+            "salesCommPct": 5,
+            "taxRate": 0.16,
+            "unitOpCost": 6500,
+            "unitMatCost": 11970.75,
+            "unitPaintCost": 0,
+            "unitTreatCost": 0,
+            "unitCutCost": 0,
+            "unitInvestment": 18470.75,
+            "effectiveProfitPct": 85,
+            "unitProfit": 15700.137499999999,
+            "unitBaseSalePrice": 34170.8875,
+            "unitExtraComm": 4100.5064999999995,
+            "unitTotalWithExtra": 38271.394,
+            "unitSalesComm": 1913.5697,
+            "unitTotalWithSalesComm": 40184.9637,
+            "unitTax": 6429.5941920000005,
+            "unitInvoiceTotal": 46614.557892,
+            "opCost": 6500,
+            "matCost": 11970.75,
+            "paintCost": 0,
+            "treatCost": 0,
+            "cutCost": 0,
+            "investment": 18470.75,
+            "profit": 15700.137499999999,
+            "baseSalePrice": 34170.8875,
+            "extraComm": 4100.5064999999995,
+            "totalWithExtra": 38271.394,
+            "salesComm": 1913.5697,
+            "totalWithSalesComm": 40184.9637,
+            "tax": 6429.5941920000005,
+            "invoiceTotal": 46614.557892
+          }
+        ],
+        "totalInvestment": 18470.75,
+        "totalInvoice": 46614.557892,
+        "inMonthlyLoad": false,
+        "monthlyLoadMonth": "2026-12",
+        "scheduledDateShort": "",
+        "workloadProjectCode": "",
+        "isInvoiced": false,
+        "invoiceDate": "",
+        "invoiceFolio": ""
+      },
+      {
+        "id": 1796415414303,
+        "folio": "COT-2026-002",
+        "company": "AYM",
+        "clientName": "MAGNA ELECTRONICS SYSTEMS DE MEXICO S.A. DE C.V.",
+        "clientContact": "Jonathan Maldonado",
+        "projectRef": "ESTACION CONFORMAL",
+        "quoteDate": "2026-12-04",
+        "deliveryTime": "10 - 12 días hábiles",
+        "currency": "USD",
+        "exchangeRate": "19.5",
+        "items": [
+          {
+            "description": "FABRICACION DE ESTACION CONFORMAL, EN PERFIL 30MM, ANGULO DE ALUMINIO, CON RUEDAS ESD, ESFERA DE COBRE Y COVER COLOR GRIS..",
+            "process": "Fresadora Convencional",
+            "mainProcess": "Fresadora Convencional",
+            "mainOpHours": 5,
+            "extraProcesses": [],
+            "materials": [
+              {
+                "rawMatId": 1796400897629,
+                "category": "suministro",
+                "spec": "RUEDA ESD",
+                "cutWidthIn": 0,
+                "cutLengthIn": 0,
+                "cutQty": 4,
+                "note": "Suministro (4 pzas)",
+                "cost": 3111.44
+              },
+              {
+                "rawMatId": 1796330176476,
+                "category": "perfil",
+                "spec": "PERFIL 30MM",
+                "cutWidthIn": 0,
+                "cutLengthIn": 6,
+                "cutQty": 1,
+                "note": "Perfil Sec. 30mm\" × Largo 236\" • Corte 6.00\"",
+                "cost": 22.29
+              },
+              {
+                "rawMatId": 1796400726311,
+                "category": "angulo",
+                "spec": "ANGULO ALUMINIO",
+                "cutWidthIn": 0,
+                "cutLengthIn": 270,
+                "cutQty": 1,
+                "note": "Ángulo 1/16\" × 1.5\" × Largo 236\" • Corte 270.00\"",
+                "cost": 286.66
+              },
+              {
+                "rawMatId": 1796413076760,
+                "category": "suministro",
+                "spec": "GUSSET 40MM",
+                "cutWidthIn": 0,
+                "cutLengthIn": 0,
+                "cutQty": 8,
+                "note": "Suministro (8 pzas)",
+                "cost": 248.98
+              },
+              {
+                "rawMatId": 1796413800908,
+                "category": "suministro",
+                "spec": "COVER SLOT GRIS",
+                "cutWidthIn": 0,
+                "cutLengthIn": 0,
+                "cutQty": 50,
+                "note": "Suministro (50 pzas)",
+                "cost": 1856
+              }
+            ],
+            "materialSummary": "RUEDA ESD (Suministro (4 pzas)) + PERFIL 30MM (Perfil Sec. 30mm\" × Largo 236\" • Corte 6.00\") + ANGULO ALUMINIO (Ángulo 1/16\" × 1.5\" × Largo 236\" • Corte 270.00\") + GUSSET 40MM (Suministro (8 pzas)) + COVER SLOT GRIS (Suministro (50 pzas))",
+            "qty": 1,
+            "opHours": 5,
+            "opRate": 650,
+            "profitMode": "percent",
+            "profitInput": 65,
+            "extraCommMode": "percent",
+            "extraCommInput": 10,
+            "salesCommPct": 5,
+            "taxRate": 0.16,
+            "unitOpCost": 3250,
+            "unitMatCost": 5525.37,
+            "unitPaintCost": 0,
+            "unitTreatCost": 0,
+            "unitCutCost": 0,
+            "unitInvestment": 8775.369999999999,
+            "effectiveProfitPct": 65,
+            "unitProfit": 5703.9905,
+            "unitBaseSalePrice": 14479.360499999999,
+            "unitExtraComm": 1447.93605,
+            "unitTotalWithExtra": 15927.29655,
+            "unitSalesComm": 796.3648275,
+            "unitTotalWithSalesComm": 16723.6613775,
+            "unitTax": 2675.7858204,
+            "unitInvoiceTotal": 19399.4471979,
+            "opCost": 3250,
+            "matCost": 5525.37,
+            "paintCost": 0,
+            "treatCost": 0,
+            "cutCost": 0,
+            "investment": 8775.369999999999,
+            "profit": 5703.9905,
+            "baseSalePrice": 14479.360499999999,
+            "extraComm": 1447.93605,
+            "totalWithExtra": 15927.29655,
+            "salesComm": 796.3648275,
+            "totalWithSalesComm": 16723.6613775,
+            "tax": 2675.7858204,
+            "invoiceTotal": 19399.4471979
+          }
+        ],
+        "totalInvestment": 8775.369999999999,
+        "totalInvoice": 19399.4471979,
+        "inMonthlyLoad": false,
+        "monthlyLoadMonth": "2026-12",
+        "scheduledDateShort": "",
+        "workloadProjectCode": "",
+        "isInvoiced": false,
+        "invoiceDate": "",
+        "invoiceFolio": ""
+      },
+      {
+        "id": 1796339602753,
+        "folio": "COT-2026-201",
+        "company": "AYM",
+        "clientName": "MAGNA ELECTRONICS SYSTEMS DE MEXICO S.A. DE C.V.",
+        "clientContact": "Osiel Agustin",
+        "projectRef": "FIXTURE ROUTER WP VERSION NUEVA",
+        "quoteDate": "2026-12-03",
+        "deliveryTime": "12 - 15 días hábiles",
+        "currency": "USD",
+        "exchangeRate": "19",
+        "items": [
+          {
+            "description": "FABRICACION DE BASE ROUTER MODELO WP, EN MATERIAL SEMITRON.",
+            "process": "Centro de Maquinado CNC + Torno CNC + Fresadora Convencional",
+            "extraProcesses": [
+              {
+                "name": "Torno CNC",
+                "hours": 2,
+                "rate": 650
+              },
+              {
+                "name": "Fresadora Convencional",
+                "hours": 1,
+                "rate": 450
+              }
+            ],
+            "materials": [
+              {
+                "rawMatId": 1796330422747,
+                "spec": "SEMITRON NATURAL",
+                "cutWidthIn": 17,
+                "cutLengthIn": 21,
+                "cutQty": 1,
+                "note": "Esp. 0.5 × 17\" × 21\" (357.00 in²)",
+                "cost": 4666.67
+              },
+              {
+                "rawMatId": 1796330422747,
+                "spec": "SEMITRON NATURAL",
+                "cutWidthIn": 13,
+                "cutLengthIn": 15,
+                "cutQty": 1,
+                "note": "Esp. 0.5 × 13\" × 15\" (195.00 in²)",
+                "cost": 2549.02
+              },
+              {
+                "rawMatId": 1796330422747,
+                "spec": "SEMITRON NATURAL",
+                "cutWidthIn": 1,
+                "cutLengthIn": 17,
+                "cutQty": 1,
+                "note": "Esp. 0.5 × 1\" × 17\" (17.00 in²)",
+                "cost": 222.22
+              },
+              {
+                "rawMatId": 1796330422747,
+                "spec": "SEMITRON NATURAL",
+                "cutWidthIn": 1,
+                "cutLengthIn": 17,
+                "cutQty": 1,
+                "note": "Esp. 0.5 × 1\" × 17\" (17.00 in²)",
+                "cost": 222.22
+              },
+              {
+                "rawMatId": 1796329614326,
+                "spec": "PLACA ALUMINIO T6061",
+                "cutWidthIn": 1,
+                "cutLengthIn": 17,
+                "cutQty": 1,
+                "note": "Esp. 0.75 × 1\" × 17\" (17.00 in²)",
+                "cost": 118.62
+              },
+              {
+                "rawMatId": 1796329614326,
+                "spec": "PLACA ALUMINIO T6061",
+                "cutWidthIn": 1,
+                "cutLengthIn": 17,
+                "cutQty": 1,
+                "note": "Esp. 0.75 × 1\" × 17\" (17.00 in²)",
+                "cost": 118.62
+              }
+            ],
+            "materialSummary": "SEMITRON NATURAL (Esp. 0.5 × 17\" × 21\" (357.00 in²)) + SEMITRON NATURAL (Esp. 0.5 × 13\" × 15\" (195.00 in²)) + SEMITRON NATURAL (Esp. 0.5 × 1\" × 17\" (17.00 in²)) + SEMITRON NATURAL (Esp. 0.5 × 1\" × 17\" (17.00 in²)) + PLACA ALUMINIO T6061 (Esp. 0.75 × 1\" × 17\" (17.00 in²)) + PLACA ALUMINIO T6061 (Esp. 0.75 × 1\" × 17\" (17.00 in²))",
+            "qty": 2,
+            "opHours": 16.5,
+            "opRate": 950,
+            "salesCommPct": 5,
+            "taxRate": 0.16,
+            "unitOpCost": 14575,
+            "unitMatCost": 7897.370000000001,
+            "unitPaintCost": 0,
+            "unitTreatCost": 0,
+            "unitCutCost": 0,
+            "unitInvestment": 22472.370000000003,
+            "effectiveProfitPct": 60,
+            "unitProfit": 13483.422,
+            "unitBaseSalePrice": 35955.792,
+            "unitExtraComm": 3595.5792,
+            "unitTotalWithExtra": 39551.3712,
+            "unitSalesComm": 1977.5685600000002,
+            "unitTotalWithSalesComm": 41528.93976,
+            "unitTax": 6644.6303616000005,
+            "unitInvoiceTotal": 48173.5701216,
+            "opCost": 29150,
+            "matCost": 15794.740000000002,
+            "paintCost": 0,
+            "treatCost": 0,
+            "cutCost": 0,
+            "investment": 44944.740000000005,
+            "profit": 26966.844,
+            "baseSalePrice": 71911.584,
+            "extraComm": 7191.1584,
+            "totalWithExtra": 79102.7424,
+            "salesComm": 3955.1371200000003,
+            "totalWithSalesComm": 83057.87952,
+            "tax": 13289.260723200001,
+            "invoiceTotal": 96347.1402432
+          }
+        ],
+        "totalInvestment": 44944.740000000005,
+        "totalInvoice": 96347.1402432,
+        "inMonthlyLoad": false,
+        "monthlyLoadMonth": "2026-12",
+        "scheduledDateShort": "",
+        "isInvoiced": false,
+        "invoiceDate": "",
+        "invoiceFolio": ""
+      }
+    ],
+    "clients": [
+      {
+        "company": "INDUSTRIAS ELECTRONICAS DEL PACIFICO S.A. DE C.V.",
+        "contacts": [
+          "Diego Almanza"
+        ]
+      },
+      {
+        "company": "MAGNA ELECTRONICS SYSTEMS DE MEXICO S.A. DE C.V.",
+        "contacts": [
+          "Miryam Vazquez"
+        ]
+      },
+      {
+        "company": "MAGNA ELECTRONICS SYSTEMS DE MEXICO S.A. DE C.V.",
+        "contacts": [
+          "Jose Cardozo"
+        ]
+      },
+      {
+        "company": "MAGNA ELECTRONICS SYSTEMS DE MEXICO S.A. DE C.V.",
+        "contacts": [
+          "Felipe Perfecto"
+        ]
+      },
+      {
+        "company": "MAGNA ELECTRONICS SYSTEMS DE MEXICO S.A. DE C.V.",
+        "contacts": [
+          "Jonathan Maldonado"
+        ]
+      },
+      {
+        "company": "MAGNA ELECTRONICS SYSTEMS DE MEXICO S.A. DE C.V.",
+        "contacts": [
+          "Osiel Agustin"
+        ]
+      },
+      {
+        "company": "MAGNA ELECTRONICS SYSTEMS DE MEXICO S.A. DE C.V.",
+        "contacts": [
+          "Lizeth Marquez"
+        ]
+      },
+      {
+        "company": "ROCKWELL AUTOMATION MONTERREY MANUFACTURING S DE R.L. DE C.V.",
+        "contacts": [
+          "Ruben Guevara"
+        ]
+      },
+      {
+        "company": "ROCKWELL AUTOMATION MONTERREY MANUFACTURING S DE R.L. DE C.V.",
+        "contacts": [
+          "Orlando Calderon"
+        ]
+      }
+    ],
+    "rawMaterials": [
+      {
+        "id": 1796677241932,
+        "category": "placa",
+        "name": "MELAMINA MDF",
+        "thicknessIn": "0.590",
+        "widthIn": 48,
+        "lengthIn": 96,
+        "qty": 1,
+        "unitPrice": 700,
+        "taxRate": 0.16
+      },
+      {
+        "id": 1796676978071,
+        "category": "placa",
+        "name": "TAPETE ESD AZUL",
+        "thicknessIn": ".0788",
+        "widthIn": 49,
+        "lengthIn": 394,
+        "qty": 1,
+        "unitPrice": 66160,
+        "taxRate": 0.16
+      },
+      {
+        "id": 1796413800908,
+        "category": "suministro",
+        "name": "COVER SLOT GRIS",
+        "thicknessIn": "",
+        "widthIn": 0,
+        "lengthIn": 0,
+        "qty": 1,
+        "unitPrice": 32,
+        "taxRate": 0.16
+      },
+      {
+        "id": 1796413076760,
+        "category": "suministro",
+        "name": "GUSSET 40MM",
+        "thicknessIn": "",
+        "widthIn": 0,
+        "lengthIn": 0,
+        "qty": 1,
+        "unitPrice": 26.83,
+        "taxRate": 0.16
+      },
+      {
+        "id": 1796413006750,
+        "category": "suministro",
+        "name": "GUSSET 30MM",
+        "thicknessIn": "",
+        "widthIn": 0,
+        "lengthIn": 0,
+        "qty": 1,
+        "unitPrice": 43.25,
+        "taxRate": 0.16
+      },
+      {
+        "id": 1796400897629,
+        "name": "RUEDA ESD",
+        "thicknessIn": "",
+        "widthIn": 0,
+        "lengthIn": 0,
+        "qty": 1,
+        "unitPrice": 670.57,
+        "taxRate": 0.16,
+        "category": "suministro"
+      },
+      {
+        "id": 1796400726311,
+        "name": "ANGULO ALUMINIO",
+        "thicknessIn": "1/16",
+        "widthIn": 1.5,
+        "lengthIn": 236,
+        "qty": 1,
+        "unitPrice": 216,
+        "taxRate": 0.16,
+        "category": "angulo"
+      },
+      {
+        "id": 1796330422747,
+        "name": "SEMITRON NATURAL",
+        "thicknessIn": "0.5",
+        "widthIn": 24,
+        "lengthIn": 48,
+        "qty": 1,
+        "unitPrice": 12981.76,
+        "taxRate": 0.16
+      },
+      {
+        "id": 1796330176476,
+        "name": "PERFIL 30MM",
+        "thicknessIn": "30mm",
+        "widthIn": 0,
+        "lengthIn": 236,
+        "qty": 1,
+        "unitPrice": 755.75,
+        "taxRate": 0.16,
+        "category": "perfil"
+      },
+      {
+        "id": 1796330078402,
+        "name": "PERFIL 40MM R8",
+        "thicknessIn": "40mm",
+        "widthIn": 0,
+        "lengthIn": 236,
+        "qty": 1,
+        "unitPrice": 1481.22,
+        "taxRate": 0.16,
+        "category": "perfil"
+      },
+      {
+        "id": 1796329983978,
+        "name": "REDONDO ALUMINIO",
+        "thicknessIn": "1",
+        "widthIn": 0,
+        "lengthIn": 144,
+        "qty": 1,
+        "unitPrice": 900,
+        "taxRate": 0.16,
+        "category": "redondo"
+      },
+      {
+        "id": 1796329837052,
+        "name": "SOLERA ALUMINIO",
+        "thicknessIn": ".5",
+        "widthIn": 5,
+        "lengthIn": 23,
+        "qty": 1,
+        "unitPrice": 475,
+        "taxRate": 0.16,
+        "category": "solera"
+      },
+      {
+        "id": 1796329746801,
+        "name": "SOLERA ALUMINIO",
+        "thicknessIn": "1",
+        "widthIn": 3,
+        "lengthIn": 7,
+        "qty": 1,
+        "unitPrice": 160,
+        "taxRate": 0.16,
+        "category": "solera"
+      },
+      {
+        "id": 1796329722781,
+        "name": "SOLERA ALUMINIO",
+        "thicknessIn": ".375",
+        "widthIn": 2,
+        "lengthIn": 22,
+        "qty": 1,
+        "unitPrice": 150,
+        "taxRate": 0.16,
+        "category": "solera"
+      },
+      {
+        "id": 1796329693668,
+        "name": "SOLERA ALUMINIO",
+        "thicknessIn": ".5",
+        "widthIn": 4,
+        "lengthIn": 20,
+        "qty": 1,
+        "unitPrice": 380,
+        "taxRate": 0.16,
+        "category": "solera"
+      },
+      {
+        "id": 1796329614326,
+        "name": "PLACA ALUMINIO T6061",
+        "thicknessIn": "0.75",
+        "widthIn": 3.5,
+        "lengthIn": 38,
+        "qty": 1,
+        "unitPrice": 800,
+        "taxRate": 0.16
+      },
+      {
+        "id": 1796322723682,
+        "name": "PLACA ALUMINIO T6061",
+        "thicknessIn": "0.5",
+        "widthIn": 8.5,
+        "lengthIn": 18,
+        "qty": 1,
+        "unitPrice": 650,
+        "taxRate": 0.16
+      },
+      {
+        "id": 1796322616529,
+        "name": "PLACA ALUMINIO T6061",
+        "thicknessIn": "3/8",
+        "widthIn": 48,
+        "lengthIn": 48,
+        "qty": 1,
+        "unitPrice": 6800,
+        "taxRate": 0.16
+      },
+      {
+        "id": 1796322459363,
+        "name": "PLACA ALUMINIO T6061",
+        "widthIn": 48,
+        "lengthIn": 120,
+        "qty": 1,
+        "unitPrice": 15200,
+        "taxRate": 0.16,
+        "thicknessIn": "1/4"
+      }
+    ]
+  }
+}
